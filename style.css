@@ -1,0 +1,50 @@
+body {
+    background-color: black;
+    margin: 0;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+h1 {
+    text-align: center;
+    color: aliceblue;
+    font-size: 3rem;
+    margin-top: 30px;
+    text-shadow: 2px 2px 5px red;
+}
+
+.container {
+    width: 40%;
+    margin: 50px auto;
+    text-align: center;
+}
+
+.row {
+    display: flex;
+    justify-content: center;
+}
+
+.col {
+    height: 200px;
+    width: 200px;
+    margin: 20px;
+    border-radius: 20%;
+    box-shadow: 0 10px 40px white, inset 0 -4px 10px white;
+}
+
+.red { background-color: red; }
+.blue { background-color: blue; }
+.green { background-color: green; }
+.yellow { background-color: yellow; }
+
+.clicked {
+    opacity: 0.6;
+    box-shadow: 0 30px 40px black, inset 0 -4px 10px black;
+}
+
+.Game-Over {
+    background-color: red !important;
+}
+
+/* .flash{
+    background-color: red;
+} */
